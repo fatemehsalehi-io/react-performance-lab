@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.DS_Store
